@@ -1,4 +1,5 @@
 import json
+from esiti import E
 # anno, chi comincia, bandiera, dem(1/0), contro, nome, morti, fonte(0 Cow,1 Ucdp), nota
 G=[(1947,'India','in',0,'Pakistan','Prima guerra del Kashmir',3500),
 (1948,'Giordania','jo',0,'Israele','Prima guerra arabo-israeliana',8000,0,'Al suo fianco Egitto, Siria, Iraq e Libano'),
@@ -41,6 +42,6 @@ G=[(1947,'India','in',0,'Pakistan','Prima guerra del Kashmir',3500),
 (2022,'Russia','ru',0,'Ucraina','Invasione dell\'Ucraina',372588,1,'Morti fino a dicembre 2025'),
 (2025,'Israele','il',1,'Iran','Guerra dei dodici giorni',1222,1),
 (2026,'Usa e Israele','us',1,'Iran','Guerra all\'Iran',3859,1,'Dato provvisorio, gennaio-ottobre. Regime classificato al 2025, ultimo anno disponibile')]
-GG=[dict(y=g[0],n=g[1],f=g[2],d=g[3],v=g[4],g=g[5],m=g[6],u=g[7] if len(g)>7 else 0,x=g[8] if len(g)>8 else '') for g in G]
+GG=[dict(y=g[0],n=g[1],f=g[2],d=g[3],v=g[4],g=g[5],m=g[6],u=g[7] if len(g)>7 else 0,x=g[8] if len(g)>8 else '',e=e) for g,e in zip(G,E)];assert len(G)==len(E)
 if __name__=='__main__':
     d=sum(g['d'] for g in GG);print(len(GG),'dem',d,'aut',len(GG)-d,round(d/len(GG)*100,1))
