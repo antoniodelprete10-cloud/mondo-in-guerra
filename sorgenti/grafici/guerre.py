@@ -1,7 +1,7 @@
 import json
 from esiti import E
 # anno, chi comincia, bandiera, dem(1/0), contro, nome, morti, fonte(0 Cow,1 Ucdp), nota
-G=[(1947,'India','in',0,'Pakistan','Prima guerra del Kashmir',3500),
+G=[(1947,'India','in',0,'Pakistan','Prima guerra del Kashmir',3500,0,'Il dataset Cow la fa cominciare il 26 ottobre 1947'),
 (1948,'Giordania','jo',0,'Israele','Prima guerra arabo-israeliana',8000,0,'Al suo fianco Egitto, Siria, Iraq e Libano'),
 (1950,'Corea del Nord','kp',0,'Corea del Sud','Guerra di Corea',910084),
 (1954,'Cina','cn',0,'Taiwan','Prima crisi dello Stretto',2370),
@@ -22,26 +22,26 @@ G=[(1947,'India','in',0,'Pakistan','Prima guerra del Kashmir',3500),
 (1974,'Turchia','tr',1,'Cipro','Invasione di Cipro',1500),
 (1975,'Sudafrica','za28',0,'Angola e Cuba','Guerra in Angola',2700),
 (1977,'Somalia','so',0,'Etiopia','Guerra dell\'Ogaden',10500),
-(1977,'Cambogia','kr_',0,'Vietnam','Guerra tra Cambogia e Vietnam',8000),
+(1977,'Cambogia','kr_',0,'Vietnam','Guerra tra Cambogia e Vietnam',8000,0,'Gli scontri di frontiera risalgono al 1975, il dataset Cow fa partire la guerra dal settembre 1977'),
 (1978,'Uganda','ug',0,'Tanzania','Guerra tra Uganda e Tanzania',3000),
 (1979,'Cina','cn',0,'Vietnam','Guerra tra Cina e Vietnam',21000),
 (1980,'Iraq','iq80',0,'Iran','Guerra Iran-Iraq',1250000),
-(1982,'Argentina','ar',0,'Regno Unito','Guerra delle Falkland',1001),
+(1982,'Argentina','ar',0,'Regno Unito','Guerra delle Falkland',1001,0,'È la stima Cow: i caduti accertati dei due eserciti sono circa 900'),
 (1982,'Israele','il',1,'Siria','Guerra in Libano',1655),
 (1986,'Ciad','td',0,'Libia','Guerra delle Toyota',8000),
 (1987,'Cina','cn',0,'Vietnam','Scontri di frontiera',4000),
 (1990,'Iraq','iq80',0,'Kuwait','Guerra del Golfo',41466),
 (1992,'Jugoslavia','yu92',0,'Bosnia e Croazia','Guerra di Bosnia',5240,0,'Solo la fase classificata come guerra tra Stati'),
-(1993,'Armenia','am',1,'Azerbaigian','Guerra del Nagorno Karabakh',14000),
+(1993,'Armenia','am',1,'Azerbaigian','Guerra del Nagorno Karabakh',14000,0,'La guerra del 2020, 7.538 morti, non è nel grafico: Ucdp la classifica come conflitto interno'),
 (1995,'Ecuador','ec',1,'Perù','Guerra del Cenepa',1500),
 (1998,'Eritrea','er',0,'Etiopia','Guerra tra Eritrea ed Etiopia',120000),
-(1999,'Nato','nato',1,'Jugoslavia','Guerra del Kosovo',5002),
+(1999,'Nato','nato',1,'Jugoslavia','Guerra del Kosovo',5002,0,'Cow indica sette Paesi: Usa, Regno Unito, Francia, Germania, Italia, Paesi Bassi e Turchia'),
 (1999,'Pakistan','pk',0,'India','Guerra di Kargil',1172),
 (2001,'Usa e Regno Unito','us',1,'Afghanistan','Invasione dell\'Afghanistan',4002,0,'Solo la fase contro il governo talebano, finita nel 2001'),
 (2003,'Usa, Uk, Australia','us',1,'Iraq','Invasione dell\'Iraq',7173,0,'Solo la fase contro il governo di Saddam Hussein'),
-(2022,'Russia','ru',0,'Ucraina','Invasione dell\'Ucraina',372588,1,'Morti fino a dicembre 2025'),
-(2025,'Israele','il',1,'Iran','Guerra dei dodici giorni',1222,1),
-(2026,'Usa e Israele','us',1,'Iran','Guerra all\'Iran',3859,1,'Dato provvisorio, gennaio-ottobre. Regime classificato al 2025, ultimo anno disponibile')]
+(2022,'Russia','ru',0,'Ucraina','Invasione dell\'Ucraina',372588,1,'Morti dal 2022 al 2025. Nel Donbass si combatteva dal 2014, ma Ucdp parla di guerra tra Stati solo dal 2022'),
+(2025,'Israele','il',1,'Iran','Guerra dei dodici giorni',1222,1,'Totale Ucdp del 2025 per lo scontro tra Iran, Israele e Usa, già attivo dal 2018. Supera quota mille solo contando anche i civili: Teheran ha dichiarato 786 militari e 276 civili uccisi'),
+(2026,'Usa e Israele','us',1,'Iran','Guerra all\'Iran',3859,1,'Dato provvisorio, gennaio-ottobre, senza la repressione interna iraniana. Regime classificato al 2025, ultimo anno disponibile')]
 GG=[dict(y=g[0],n=g[1],f=g[2],d=g[3],v=g[4],g=g[5],m=g[6],u=g[7] if len(g)>7 else 0,x=g[8] if len(g)>8 else '',e=e) for g,e in zip(G,E)];assert len(G)==len(E)
 if __name__=='__main__':
     d=sum(g['d'] for g in GG);print(len(GG),'dem',d,'aut',len(GG)-d,round(d/len(GG)*100,1))

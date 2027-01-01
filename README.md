@@ -20,5 +20,7 @@ Pagina indice con anteprime e codici per il Cms: https://antoniodelprete10-cloud
 ## Fonti
 I link sono sotto ciascun grafico e nelle schede. Dati aggiornati al 31 dicembre 2026 per il mappamondo, al 2025 per i dati storici
 - Ucdp/Prio, Prio Battle Deaths, Correlates of War 4.0, V-Dem 16
+- Morti del 2026: Ucdp Candidate 26.01.26.09 e 26.0.10, gennaio-ottobre, dati provvisori, totali elaborati da DaveManuel.com
+- In `data/chi-comincia.csv` i morti fino al 2007 sono solo militari (Cow), quelli successivi comprendono i civili (Ucdp)
 - Mappe: DeepState (Ucraina), Frontlines (Etiopia), elaborazioni Radar da fonti indicate nelle schede (Sudan, Congo, Yemen, Libano, Myanmar). Per il Sudan motivi e fonti di ogni distretto sono in `data/sudan-controllo.csv`
 - Confini: Natural Earth, geoBoundaries. Immagini satellitari: Nasa

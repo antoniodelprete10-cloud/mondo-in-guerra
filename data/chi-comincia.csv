@@ -1,42 +1,42 @@
-anno;chi_attacca;contro;guerra;esito;morti;regime;fonte;nota
-1947;India;Pakistan;Prima guerra del Kashmir;Cessate il fuoco Onu nel 1949, il Kashmir resta diviso;3500;dittatura;Correlates of War;
-1948;Giordania;Israele;Prima guerra arabo-israeliana;Israele resiste e si allarga oltre il piano Onu, armistizi nel 1949;8000;dittatura;Correlates of War;Al suo fianco Egitto, Siria, Iraq e Libano
-1950;Corea del Nord;Corea del Sud;Guerra di Corea;Armistizio nel 1953, confine quasi invariato, la pace non è mai stata firmata;910084;dittatura;Correlates of War;
-1954;Cina;Taiwan;Prima crisi dello Stretto;Taiwan lascia le isole Tachen ma conserva Quemoy e Matsu;2370;dittatura;Correlates of War;
-1956;Israele;Egitto;Guerra di Suez;Israele conquista il Sinai, poi si ritira sotto la pressione di Usa, Urss e Onu;3221;democrazia;Correlates of War;Poi intervengono Francia e Regno Unito
-1956;Urss;Ungheria;Invasione dell'Ungheria;L'Urss schiaccia la rivolta e impone un nuovo governo;2426;dittatura;Correlates of War;
-1957;Marocco;Spagna e Francia;Guerra di Ifni;La Spagna cede Capo Juby ma tiene Ifni, che lascerà nel 1969;1122;dittatura;Correlates of War;
-1958;Cina;Taiwan;Seconda crisi dello Stretto;Gli attacchi si fermano, Taiwan conserva Quemoy e Matsu;1800;dittatura;Correlates of War;
-1962;Cina;India;Guerra dell'Himalaya;La Cina prevale, tiene l'Aksai Chin e proclama il cessate il fuoco;1853;dittatura;Correlates of War;
-1965;Stati Uniti;Vietnam del Nord;Guerra del Vietnam;Gli Usa si ritirano nel 1973, due anni dopo il Nord conquista Saigon;1021442;democrazia;Correlates of War;Il conteggio parte dall'intervento diretto americano, il conflitto era cominciato prima
-1965;Pakistan;India;Seconda guerra del Kashmir;Cessate il fuoco Onu, si torna ai confini di prima;7061;dittatura;Correlates of War;
-1967;Israele;Egitto, Siria e Giordania;Guerra dei sei giorni;Israele prevale e occupa Sinai, Gaza, Cisgiordania e Golan;19600;democrazia;Correlates of War;
-1968;Vietnam del Nord;Laos e Stati Uniti;Guerra in Laos;Accordo di pace nel 1973, due anni dopo i comunisti prendono il potere;13875;dittatura;Correlates of War;
-1969;Egitto;Israele;Guerra di attrito;Cessate il fuoco nell'agosto 1970, nessun cambio di confine;5368;dittatura;Correlates of War;
-1969;El Salvador;Honduras;Guerra del calcio;Cessate il fuoco dopo quattro giorni, El Salvador si ritira;1900;dittatura;Correlates of War;
-1970;Vietnam del Nord;Cambogia e Stati Uniti;Guerra in Cambogia;La guerra diventa civile, nel 1975 vincono i Khmer rossi;6525;dittatura;Correlates of War;
-1971;Pakistan;India;Guerra del Bangladesh;Il Pakistan si arrende, nasce il Bangladesh;11223;dittatura;Correlates of War;
-1973;Egitto e Siria;Israele;Guerra del Kippur;Israele respinge l'attacco, nel 1979 firma la pace con l'Egitto;14439;dittatura;Correlates of War;
-1974;Turchia;Cipro;Invasione di Cipro;La Turchia occupa il Nord dell'isola, Cipro è ancora divisa;1500;democrazia;Correlates of War;
-1975;Sudafrica;Angola e Cuba;Guerra in Angola;I sudafricani si ritirano nel 1976, la guerra civile angolana continua;2700;dittatura;Correlates of War;
-1977;Somalia;Etiopia;Guerra dell'Ogaden;La Somalia si ritira, l'Etiopia riprende l'Ogaden con l'aiuto di Cuba e Urss;10500;dittatura;Correlates of War;
-1977;Cambogia;Vietnam;Guerra tra Cambogia e Vietnam;Il Vietnam prende Phnom Penh nel 1979 e fa cadere i Khmer rossi;8000;dittatura;Correlates of War;
-1978;Uganda;Tanzania;Guerra tra Uganda e Tanzania;La Tanzania prende Kampala e fa cadere Idi Amin;3000;dittatura;Correlates of War;
-1979;Cina;Vietnam;Guerra tra Cina e Vietnam;La Cina si ritira dopo un mese, entrambi rivendicano il successo;21000;dittatura;Correlates of War;
-1980;Iraq;Iran;Guerra Iran-Iraq;Cessate il fuoco nel 1988, confini invariati;1250000;dittatura;Correlates of War;
-1982;Argentina;Regno Unito;Guerra delle Falkland;Il Regno Unito riprende le isole, in Argentina cade la giunta;1001;dittatura;Correlates of War;
-1982;Israele;Siria;Guerra in Libano;Tregua con la Siria dopo pochi giorni, Israele resta nel Sud del Libano fino al 2000;1655;democrazia;Correlates of War;
-1986;Ciad;Libia;Guerra delle Toyota;Il Ciad caccia i libici dal Nord, la striscia di Aouzou torna sua nel 1994;8000;dittatura;Correlates of War;
-1987;Cina;Vietnam;Scontri di frontiera;Scontri senza un vincitore, rapporti normalizzati nel 1991;4000;dittatura;Correlates of War;
-1990;Iraq;Kuwait;Guerra del Golfo;Una coalizione guidata dagli Usa libera il Kuwait nel 1991;41466;dittatura;Correlates of War;
-1992;Jugoslavia;Bosnia e Croazia;Guerra di Bosnia;La Bosnia è indipendente, il conflitto prosegue come guerra civile fino al 1995;5240;dittatura;Correlates of War;Solo la fase classificata come guerra tra Stati
-1993;Armenia;Azerbaigian;Guerra del Nagorno Karabakh;Gli armeni prendono il Nagorno Karabakh, che l'Azerbaigian riconquista tra 2020 e 2023;14000;democrazia;Correlates of War;
-1995;Ecuador;Perù;Guerra del Cenepa;Tregua dopo un mese, confine definito con la pace del 1998;1500;democrazia;Correlates of War;
-1998;Eritrea;Etiopia;Guerra tra Eritrea ed Etiopia;Accordo di pace nel 2000, rapporti normalizzati solo nel 2018;120000;dittatura;Correlates of War;
-1999;Nato;Jugoslavia;Guerra del Kosovo;La Jugoslavia ritira le truppe, il Kosovo passa sotto amministrazione Onu;5002;democrazia;Correlates of War;
-1999;Pakistan;India;Guerra di Kargil;L'India riprende le posizioni, il Pakistan si ritira;1172;dittatura;Correlates of War;
-2001;Usa e Regno Unito;Afghanistan;Invasione dell'Afghanistan;Cade il governo dei talebani, che tornano al potere nel 2021;4002;democrazia;Correlates of War;Solo la fase contro il governo talebano, finita nel 2001
-2003;Usa, Uk, Australia;Iraq;Invasione dell'Iraq;Cade Saddam Hussein, comincia una lunga guerra interna;7173;democrazia;Correlates of War;Solo la fase contro il governo di Saddam Hussein
-2022;Russia;Ucraina;Invasione dell'Ucraina;Esito aperto, la Russia occupa circa un quinto del Paese;372588;dittatura;Ucdp;Morti fino a dicembre 2025
-2025;Israele;Iran;Guerra dei dodici giorni;Tregua dopo dodici giorni, la guerra riprende nel febbraio 2026;1222;democrazia;Ucdp;
-2026;Usa e Israele;Iran;Guerra all'Iran;Esito aperto, cessate il fuoco fragile dall'aprile 2026;3859;democrazia;Ucdp;Dato provvisorio, gennaio-ottobre. Regime classificato al 2025, ultimo anno disponibile
+anno;chi_attacca;contro;guerra;esito;morti;regime;chi_conta;fonte;nota
+1947;India;Pakistan;Prima guerra del Kashmir;Cessate il fuoco Onu nel 1949, il Kashmir resta diviso;3500;autocrazia;solo militari;Correlates of War;Il dataset Cow la fa cominciare il 26 ottobre 1947
+1948;Giordania;Israele;Prima guerra arabo-israeliana;Israele resiste e si allarga oltre il piano Onu, armistizi nel 1949;8000;autocrazia;solo militari;Correlates of War;Al suo fianco Egitto, Siria, Iraq e Libano
+1950;Corea del Nord;Corea del Sud;Guerra di Corea;Armistizio nel 1953, confine quasi invariato, la pace non è mai stata firmata;910084;autocrazia;solo militari;Correlates of War;
+1954;Cina;Taiwan;Prima crisi dello Stretto;Taiwan lascia le isole Tachen ma conserva Quemoy e Matsu;2370;autocrazia;solo militari;Correlates of War;
+1956;Israele;Egitto;Guerra di Suez;Israele conquista il Sinai, poi si ritira sotto la pressione di Usa, Urss e Onu;3221;democrazia;solo militari;Correlates of War;Poi intervengono Francia e Regno Unito
+1956;Urss;Ungheria;Invasione dell'Ungheria;L'Urss schiaccia la rivolta e impone un nuovo governo;2426;autocrazia;solo militari;Correlates of War;
+1957;Marocco;Spagna e Francia;Guerra di Ifni;La Spagna cede Capo Juby ma tiene Ifni, che lascerà nel 1969;1122;autocrazia;solo militari;Correlates of War;
+1958;Cina;Taiwan;Seconda crisi dello Stretto;Gli attacchi si fermano, Taiwan conserva Quemoy e Matsu;1800;autocrazia;solo militari;Correlates of War;
+1962;Cina;India;Guerra dell'Himalaya;La Cina prevale, tiene l'Aksai Chin e proclama il cessate il fuoco;1853;autocrazia;solo militari;Correlates of War;
+1965;Stati Uniti;Vietnam del Nord;Guerra del Vietnam;Gli Usa si ritirano nel 1973, due anni dopo il Nord conquista Saigon;1021442;democrazia;solo militari;Correlates of War;Il conteggio parte dall'intervento diretto americano, il conflitto era cominciato prima
+1965;Pakistan;India;Seconda guerra del Kashmir;Cessate il fuoco Onu, si torna ai confini di prima;7061;autocrazia;solo militari;Correlates of War;
+1967;Israele;Egitto, Siria e Giordania;Guerra dei sei giorni;Israele prevale e occupa Sinai, Gaza, Cisgiordania e Golan;19600;democrazia;solo militari;Correlates of War;
+1968;Vietnam del Nord;Laos e Stati Uniti;Guerra in Laos;Accordo di pace nel 1973, due anni dopo i comunisti prendono il potere;13875;autocrazia;solo militari;Correlates of War;
+1969;Egitto;Israele;Guerra di attrito;Cessate il fuoco nell'agosto 1970, nessun cambio di confine;5368;autocrazia;solo militari;Correlates of War;
+1969;El Salvador;Honduras;Guerra del calcio;Cessate il fuoco dopo quattro giorni, El Salvador si ritira;1900;autocrazia;solo militari;Correlates of War;
+1970;Vietnam del Nord;Cambogia e Stati Uniti;Guerra in Cambogia;La guerra diventa civile, nel 1975 vincono i Khmer rossi;6525;autocrazia;solo militari;Correlates of War;
+1971;Pakistan;India;Guerra del Bangladesh;Il Pakistan si arrende, nasce il Bangladesh;11223;autocrazia;solo militari;Correlates of War;
+1973;Egitto e Siria;Israele;Guerra del Kippur;Israele respinge l'attacco, nel 1979 firma la pace con l'Egitto;14439;autocrazia;solo militari;Correlates of War;
+1974;Turchia;Cipro;Invasione di Cipro;La Turchia occupa il Nord dell'isola, Cipro è ancora divisa;1500;democrazia;solo militari;Correlates of War;
+1975;Sudafrica;Angola e Cuba;Guerra in Angola;I sudafricani si ritirano nel 1976, la guerra civile angolana continua;2700;autocrazia;solo militari;Correlates of War;
+1977;Somalia;Etiopia;Guerra dell'Ogaden;La Somalia si ritira, l'Etiopia riprende l'Ogaden con l'aiuto di Cuba e Urss;10500;autocrazia;solo militari;Correlates of War;
+1977;Cambogia;Vietnam;Guerra tra Cambogia e Vietnam;Il Vietnam prende Phnom Penh nel 1979 e fa cadere i Khmer rossi;8000;autocrazia;solo militari;Correlates of War;Gli scontri di frontiera risalgono al 1975, il dataset Cow fa partire la guerra dal settembre 1977
+1978;Uganda;Tanzania;Guerra tra Uganda e Tanzania;La Tanzania prende Kampala e fa cadere Idi Amin;3000;autocrazia;solo militari;Correlates of War;
+1979;Cina;Vietnam;Guerra tra Cina e Vietnam;La Cina si ritira dopo un mese, entrambi rivendicano il successo;21000;autocrazia;solo militari;Correlates of War;
+1980;Iraq;Iran;Guerra Iran-Iraq;Cessate il fuoco nel 1988, confini invariati;1250000;autocrazia;solo militari;Correlates of War;
+1982;Argentina;Regno Unito;Guerra delle Falkland;Il Regno Unito riprende le isole, in Argentina cade la giunta;1001;autocrazia;solo militari;Correlates of War;È la stima Cow: i caduti accertati dei due eserciti sono circa 900
+1982;Israele;Siria;Guerra in Libano;Tregua con la Siria dopo pochi giorni, Israele resta nel Sud del Libano fino al 2000;1655;democrazia;solo militari;Correlates of War;
+1986;Ciad;Libia;Guerra delle Toyota;Il Ciad caccia i libici dal Nord, la striscia di Aouzou torna sua nel 1994;8000;autocrazia;solo militari;Correlates of War;
+1987;Cina;Vietnam;Scontri di frontiera;Scontri senza un vincitore, rapporti normalizzati nel 1991;4000;autocrazia;solo militari;Correlates of War;
+1990;Iraq;Kuwait;Guerra del Golfo;Una coalizione guidata dagli Usa libera il Kuwait nel 1991;41466;autocrazia;solo militari;Correlates of War;
+1992;Jugoslavia;Bosnia e Croazia;Guerra di Bosnia;La Bosnia è indipendente, il conflitto prosegue come guerra civile fino al 1995;5240;autocrazia;solo militari;Correlates of War;Solo la fase classificata come guerra tra Stati
+1993;Armenia;Azerbaigian;Guerra del Nagorno Karabakh;Gli armeni prendono il Nagorno Karabakh, che l'Azerbaigian riconquista tra 2020 e 2023;14000;democrazia;solo militari;Correlates of War;La guerra del 2020, 7.538 morti, non è nel grafico: Ucdp la classifica come conflitto interno
+1995;Ecuador;Perù;Guerra del Cenepa;Tregua dopo un mese, confine definito con la pace del 1998;1500;democrazia;solo militari;Correlates of War;
+1998;Eritrea;Etiopia;Guerra tra Eritrea ed Etiopia;Accordo di pace nel 2000, rapporti normalizzati solo nel 2018;120000;autocrazia;solo militari;Correlates of War;
+1999;Nato;Jugoslavia;Guerra del Kosovo;La Jugoslavia ritira le truppe, il Kosovo passa sotto amministrazione Onu;5002;democrazia;solo militari;Correlates of War;Cow indica sette Paesi: Usa, Regno Unito, Francia, Germania, Italia, Paesi Bassi e Turchia
+1999;Pakistan;India;Guerra di Kargil;L'India riprende le posizioni, il Pakistan si ritira;1172;autocrazia;solo militari;Correlates of War;
+2001;Usa e Regno Unito;Afghanistan;Invasione dell'Afghanistan;Cade il governo dei talebani, che tornano al potere nel 2021;4002;democrazia;solo militari;Correlates of War;Solo la fase contro il governo talebano, finita nel 2001
+2003;Usa, Uk, Australia;Iraq;Invasione dell'Iraq;Cade Saddam Hussein, comincia una lunga guerra interna;7173;democrazia;solo militari;Correlates of War;Solo la fase contro il governo di Saddam Hussein
+2022;Russia;Ucraina;Invasione dell'Ucraina;Esito aperto, la Russia occupa circa un quinto del Paese;372588;autocrazia;militari e civili;Ucdp;Morti dal 2022 al 2025. Nel Donbass si combatteva dal 2014, ma Ucdp parla di guerra tra Stati solo dal 2022
+2025;Israele;Iran;Guerra dei dodici giorni;Tregua dopo dodici giorni, la guerra riprende nel febbraio 2026;1222;democrazia;militari e civili;Ucdp;Totale Ucdp del 2025 per lo scontro tra Iran, Israele e Usa, già attivo dal 2018. Supera quota mille solo contando anche i civili: Teheran ha dichiarato 786 militari e 276 civili uccisi
+2026;Usa e Israele;Iran;Guerra all'Iran;Esito aperto, l'accordo di giugno è saltato e gli Usa bloccano i porti iraniani;3859;democrazia;militari e civili;Ucdp;Dato provvisorio, gennaio-ottobre, senza la repressione interna iraniana. Regime classificato al 2025, ultimo anno disponibile

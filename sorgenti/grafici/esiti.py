@@ -39,4 +39,4 @@ E=["Cessate il fuoco Onu nel 1949, il Kashmir resta diviso",
 "Cade Saddam Hussein, comincia una lunga guerra interna",
 "Esito aperto, la Russia occupa circa un quinto del Paese",
 "Tregua dopo dodici giorni, la guerra riprende nel febbraio 2026",
-"Esito aperto, cessate il fuoco fragile dall'aprile 2026"]
+"Esito aperto, l'accordo di giugno è saltato e gli Usa bloccano i porti iraniani"]

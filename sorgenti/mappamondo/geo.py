@@ -94,7 +94,7 @@ pj=lambda g,i=1:shapely.transform(g,lambda q:np.column_stack((q[:,0]*(111.32*mat
 lk=pj(LB);conf=lk.boundary.intersection(pj(IS).buffer(2)).intersection(pj(box(35.0,33.0,35.64,33.29)));best=None
 for d in np.arange(3,14,.1):
     z=lk.intersection(conf.buffer(d))
-    if z.area>=605:best=d;break
+    if z.area>=620:best=d;break
 print('LB fascia km',best,z.area);zl=pj(z,-1);add('lb',occ=enc(zl,.001,4));NE['LBN']=LB
 P=dict(feats('PSE',2));GZ=['North Gaza','Gaza','Deir Al Balah','Khan Yunis','Rafah'];NE['GAZ']=U([P[n].buffer(.0003) for n in GZ]).buffer(-.0003)
 add('gaza',gov=enc(U([P[n].boundary.buffer(.0001) for n in GZ]),0,4))
